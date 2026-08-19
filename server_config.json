@@ -1,0 +1,124 @@
+{
+    "DEVICES": {
+        "WAN": {
+            "GOOGLE DNS": {
+                "ip": "8.8.8.8",
+                "type": "INTERNET"
+            },
+            "YOUTUBE": {
+                "ip": "youtube.com",
+                "type": "INTERNET"
+            },
+            "RUIJIE RG209GC": {
+                "ip": "192.168.223.1",
+                "type": "ROUTER"
+            },
+            "MIKROTIK RB750": {
+                "ip": "10.10.88.1",
+                "type": "ROUTER"
+            },
+            "HSP": {
+                "ip": "192.168.71.1",
+                "type": "WAN"
+            },
+            "IFORTE": {
+                "ip": "103.182.201.202",
+                "type": "WAN"
+            }
+        },
+        "PC": {
+            "MAC MINI CG 1": {
+                "ip": "192.168.223.151",
+                "role": "CG"
+            },
+            "CG 2": {
+                "ip": "192.168.223.64",
+                "role": "CG"
+            },
+            "RESOLUME-PC": {
+                "ip": "192.168.223.113",
+                "role": "RESOLUME"
+            },
+            "DIRECTOR": {
+                "ip": "192.168.223.120",
+                "role": "DIRECTOR"
+            },
+            "STREAMING": {
+                "ip": "192.168.223.14",
+                "role": "STREAMING"
+            }
+        },
+        "DEVICE": {
+            "TELEVISION HD": {
+                "ip": "192.168.223.102",
+                "type": "DISPLAY"
+            },
+            "CONSTELLATION 4K": {
+                "ip": "192.168.223.200",
+                "type": "BLACKMAGIC"
+            },
+            "ATEM MINI PRO ISO": {
+                "ip": "192.168.223.11",
+                "type": "ATEM"
+            },
+            "STREAM ENCODER": {
+                "ip": "192.168.223.21",
+                "type": "ENCODER"
+            }
+        }
+    },
+    "PC_MAC_ADDRESSES": {
+        "192.168.223.14": "7C-10-C9-1E-09-1B",
+        "192.168.223.113": "DC-EA-E7-2C-EB-EE",
+        "192.168.223.151": "",
+        "192.168.223.64": "",
+        "192.168.223.120": ""
+    },
+    "ATEM_SWITCHERS": {
+        "ATEM MINI PRO ISO": {
+            "ip": "192.168.223.11",
+            "port": 9910,
+            "me_count": 1,
+            "sources": {
+                "0": "Black",
+                "1": "HDMI 1",
+                "2": "HDMI 2",
+                "3": "HDMI 3",
+                "4": "HDMI 4",
+                "1000": "Color Bars",
+                "2001": "Color 1",
+                "2002": "Color 2",
+                "3010": "Media Player 1"
+            }
+        },
+        "ATEM CONSTELLATION 4K": {
+            "ip": "192.168.223.200",
+            "port": 9910,
+            "me_count": 4,
+            "sources": {
+                "0": "Black",
+                "1": "Input 1",
+                "2": "Input 2",
+                "3": "Input 3",
+                "4": "Input 4",
+                "5": "Input 5",
+                "6": "Input 6",
+                "7": "Input 7",
+                "8": "Input 8",
+                "9": "Input 9",
+                "10": "Input 10",
+                "11": "Input 11",
+                "12": "Input 12",
+                "13": "Input 13",
+                "14": "Input 14",
+                "15": "Input 15",
+                "16": "Input 16",
+                "1000": "Color Bars",
+                "2001": "Color 1",
+                "2002": "Color 2",
+                "3010": "Media Player 1",
+                "3020": "Media Player 2"
+            }
+        }
+    }
+}
